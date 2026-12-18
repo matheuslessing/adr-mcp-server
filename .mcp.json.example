@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "adr-docs": {
+      "command": "node",
+      "args": ["./src/server.mjs"],
+      "env": {
+        "ADR_DIR": "./docs/adr"
+      }
+    }
+  }
+}
